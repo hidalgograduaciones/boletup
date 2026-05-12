@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arkhe Video Engine</title>
+  </head>
+  <body style="font-family: sans-serif; margin: 2rem;">
+    <h1>Arkhe Video Engine</h1>
+
+    <form id="form" enctype="multipart/form-data">
+      <label>Avatar (imagen): <input type="file" name="avatar" accept="image/*" /></label>
+      <br /><br />
+      <label>Audio (obligatorio): <input type="file" name="audio" accept="audio/*" required /></label>
+      <br /><br />
+      <button type="submit">Generar video</button>
+    </form>
+
+    <p id="status"></p>
+    <video id="player" controls style="width: 640px; max-width: 100%; display: none;"></video>
+
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
